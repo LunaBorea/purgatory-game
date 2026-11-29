@@ -69,7 +69,7 @@ func take_damage_percent(percent: float, source_position: Vector2 = Vector2.INF,
 	if percent <= 0.0 or is_invulnerable():
 		return
 	damaged_percent.emit(percent)
-	var recoil_strength := clampf(recoil_multiplier, 0.0, 1.0)
+	var recoil_strength := clampf(recoil_multiplier, 0.0, 2.0)
 	var knockback_direction := signf(global_position.x - source_position.x) if source_position != Vector2.INF else -float(last_direction)
 	if is_zero_approx(knockback_direction):
 		knockback_direction = -float(last_direction)

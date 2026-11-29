@@ -1,0 +1,73 @@
+[gd_resource type="SpriteFrames" load_steps=24 format=3]
+
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_00.png" id="idle_00"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_01.png" id="idle_01"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_02.png" id="idle_02"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_03.png" id="idle_03"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_04.png" id="idle_04"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_05.png" id="idle_05"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Idle/idle_06.png" id="idle_06"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_00.png" id="slam_00"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_01.png" id="slam_01"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_02.png" id="slam_02"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_03.png" id="slam_03"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_04.png" id="slam_04"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_05.png" id="slam_05"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_06.png" id="slam_06"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_07.png" id="slam_07"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/Slam/slam_08.png" id="slam_08"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_00.png" id="recover_00"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_01.png" id="recover_01"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_02.png" id="recover_02"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_03.png" id="recover_03"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_04.png" id="recover_04"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_05.png" id="recover_05"]
+[ext_resource type="Texture2D" path="res://Assets/Entities/Enemies/Thwomp/SlamToIdle/recover_06.png" id="recover_06"]
+
+[resource]
+animations = [
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("idle_00")},
+{"duration": 1.0, "texture": ExtResource("idle_01")},
+{"duration": 1.0, "texture": ExtResource("idle_02")},
+{"duration": 1.0, "texture": ExtResource("idle_03")},
+{"duration": 1.0, "texture": ExtResource("idle_04")},
+{"duration": 1.0, "texture": ExtResource("idle_05")},
+{"duration": 1.0, "texture": ExtResource("idle_06")}
+],
+"loop": true,
+"name": &"Idle",
+"speed": 12.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("slam_00")},
+{"duration": 1.0, "texture": ExtResource("slam_01")},
+{"duration": 1.0, "texture": ExtResource("slam_02")},
+{"duration": 1.0, "texture": ExtResource("slam_03")},
+{"duration": 1.0, "texture": ExtResource("slam_04")},
+{"duration": 1.0, "texture": ExtResource("slam_05")},
+{"duration": 1.0, "texture": ExtResource("slam_06")},
+{"duration": 1.0, "texture": ExtResource("slam_07")},
+{"duration": 1.0, "texture": ExtResource("slam_08")}
+],
+"loop": false,
+"name": &"Slam",
+"speed": 24.0
+},
+{
+"frames": [
+{"duration": 1.0, "texture": ExtResource("recover_00")},
+{"duration": 1.0, "texture": ExtResource("recover_01")},
+{"duration": 1.0, "texture": ExtResource("recover_02")},
+{"duration": 1.0, "texture": ExtResource("recover_03")},
+{"duration": 1.0, "texture": ExtResource("recover_04")},
+{"duration": 1.0, "texture": ExtResource("recover_05")},
+{"duration": 1.0, "texture": ExtResource("recover_06")}
+],
+"loop": false,
+"name": &"SlamToIdle",
+"speed": 15.0
+}
+]

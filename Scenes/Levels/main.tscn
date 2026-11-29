@@ -9,6 +9,7 @@
 [ext_resource type="Script" uid="uid://b2g57ekc2hpvt" path="res://Scenes/Levels/area_2d.gd" id="6_w0lsm"]
 [ext_resource type="PackedScene" path="res://Scenes/Entities/escape_door.tscn" id="7_escape_door"]
 [ext_resource type="PackedScene" path="res://Scenes/Entities/pressure_plate.tscn" id="8_pressure_plate"]
+[ext_resource type="PackedScene" path="res://Scenes/Entities/box_slammer.tscn" id="9_box_slammer"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rtip2"]
 size = Vector2(4, 32)
@@ -281,6 +282,13 @@ disabled = true
 [node name="Layer2" type="Node2D" parent="LayerManager" unique_id=541892398]
 modulate = Color(0.8235294, 0.8235294, 0.8235294, 1)
 metadata/_edit_lock_ = true
+
+[node name="BoxSlammer" parent="LayerManager/Layer2" instance=ExtResource("9_box_slammer")]
+position = Vector2(292, 375)
+layer_number = 2
+slam_distance = 136.0
+cooldown_seconds = 2.0
+damage_percent = 5.0
 
 [node name="EscapeGateBlockerL2" type="AnimatableBody2D" parent="LayerManager/Layer2" unique_id=1807843335 groups=["EscapeGateBlockers"]]
 position = Vector2(2697, 327.5)
