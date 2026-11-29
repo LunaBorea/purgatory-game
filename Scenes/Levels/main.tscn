@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" path="res://Scenes/Entities/escape_door.tscn" id="7_escape_door"]
 [ext_resource type="PackedScene" path="res://Scenes/Entities/pressure_plate.tscn" id="8_pressure_plate"]
 [ext_resource type="PackedScene" path="res://Scenes/Entities/box_slammer.tscn" id="9_box_slammer"]
+[ext_resource type="PackedScene" path="res://Scenes/UI/movement_hint.tscn" id="9_movement_hint"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_rtip2"]
 size = Vector2(4, 32)
@@ -1143,3 +1144,19 @@ script = ExtResource("6_w0lsm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1685416252]
 shape = SubResource("FallResetShape")
+
+[node name="MoveHint" parent="." unique_id=1075502944 instance=ExtResource("9_movement_hint")]
+position = Vector2(769, 387)
+hint_text = "Avoid the enemies by switching layers!"
+
+[node name="JumpHint" parent="." unique_id=665458064 instance=ExtResource("9_movement_hint")]
+position = Vector2(966, 431)
+hint_text = "F to place the orb inside the crate!"
+
+[node name="JumpHint2" parent="." unique_id=14729818 instance=ExtResource("9_movement_hint")]
+position = Vector2(1397, 257)
+hint_text = "Move the crate to the button!"
+
+[node name="JumpHint3" parent="." unique_id=305731031 instance=ExtResource("9_movement_hint")]
+position = Vector2(2381, 217)
+hint_text = "F to put the orb in the pedestal!"
